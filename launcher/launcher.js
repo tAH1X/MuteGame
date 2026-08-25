@@ -1,0 +1,1 @@
+document.querySelectorAll('.primary,.balance button,.empty button').forEach(button=>button.addEventListener('click',()=>{alert('این بخش در نسخه بعدی به سیستم رزرو Mute Game متصل می‌شود.') }));
