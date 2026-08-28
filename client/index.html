@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c10">
+  <title>MuteGame Client</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">MUTE<span>GAME</span><small>CLIENT</small></div>
+    <nav>
+      <button class="nav-item active" data-view="home">⌂ <span>خانه</span></button>
+      <button class="nav-item" data-view="library">▣ <span>کتابخانه</span></button>
+      <button class="nav-item" data-view="downloads">⇩ <span>دانلودها</span></button>
+      <button class="nav-item" data-view="settings">⚙ <span>تنظیمات</span></button>
+    </nav>
+    <div class="profile"><div class="avatar">M</div><div><b>گیمر</b><small>حساب مهمان</small></div></div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div><p class="eyebrow">MUTEGAME CLIENT</p><h1 id="pageTitle">خوش اومدی 👋</h1></div>
+      <div class="top-actions"><button class="icon-btn" id="searchBtn">⌕</button><button class="icon-btn">🔔</button></div>
+    </header>
+
+    <section id="home" class="view active-view">
+      <section class="hero">
+        <div><span class="online">● آنلاین</span><h2>بازی بعدیت<br><strong>همین‌جاست.</strong></h2><p>بازی‌هات رو یک‌جا مدیریت کن، آپدیت بگیر و با یک کلیک اجراشون کن.</p><button class="primary" data-view-target="library">مشاهده بازی‌ها</button></div>
+        <div class="hero-mark">M</div>
+      </section>
+      <section class="section"><div class="section-title"><h3>بازی‌های اخیر</h3><button data-view-target="library">همه بازی‌ها ←</button></div><div class="games" id="recentGames"></div></section>
+      <section class="section"><div class="section-title"><h3>وضعیت کلاینت</h3></div><div class="status-grid"><div><span>نسخه</span><b>0.1.0</b></div><div><span>وضعیت سرویس</span><b class="good">فعال</b></div><div><span>دانلود</span><b>آماده</b></div></div></section>
+    </section>
+
+    <section id="library" class="view"><div class="section-title"><h3>کتابخانه بازی‌ها</h3><div class="search"><input id="gameSearch" placeholder="جستجوی بازی..."><span>⌕</span></div></div><div class="games large" id="libraryGames"></div></section>
+
+    <section id="downloads" class="view"><div class="section-title"><h3>دانلودها</h3></div><div class="empty-state"><div>⇩</div><h3>دانلود فعالی نداری</h3><p>وقتی بازی جدیدی نصب یا آپدیت کنی، وضعیت اینجا نمایش داده می‌شود.</p></div></section>
+
+    <section id="settings" class="view"><div class="section-title"><h3>تنظیمات کلاینت</h3></div><div class="settings"><label><span>اجرای خودکار کلاینت</span><input type="checkbox" checked></label><label><span>نمایش اعلان‌ها</span><input type="checkbox" checked></label><label><span>شروع خودکار بازی آخر</span><input type="checkbox"></label></div></section>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
